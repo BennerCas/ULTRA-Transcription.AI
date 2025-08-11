@@ -1,0 +1,8 @@
+{
+  "name": "ULTRA-Transcription.AI",
+  "description": "An advanced web application to transcribe, edit, and analyze audio files using the power of Google's Gemini API. Upload an audio file to get started.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "prompt": ""
+}
